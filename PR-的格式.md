@@ -10,8 +10,3 @@
 Update Theme Default
 Update Source xxx (something...)
 ```
-------
-### 关于发布地址
-
-在配置文件中加入`cname`标签来自定义发布域名，可以看已经传上去的两个示例。           
-不写默认为`<文件名>.akioi.cn`
